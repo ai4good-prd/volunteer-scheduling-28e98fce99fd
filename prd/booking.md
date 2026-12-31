@@ -6,5 +6,5 @@
 }
 ---
 
-Booking text that should land on the outside edit.
+Booking text pushed onto the staged section.
 <!-- sources: ["Discovery revision 2"] -->
