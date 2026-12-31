@@ -6,5 +6,5 @@
 }
 ---
 
-Booking text redone after the refusal.
+Booking text that should land on the outside edit.
 <!-- sources: ["Discovery revision 2"] -->
