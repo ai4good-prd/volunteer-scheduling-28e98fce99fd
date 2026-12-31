@@ -6,5 +6,5 @@
 }
 ---
 
-Rules text pushed while the turn was committing.
+Rules text pushed with a copied trailer.
 <!-- sources: ["Discovery revision 2"] -->
