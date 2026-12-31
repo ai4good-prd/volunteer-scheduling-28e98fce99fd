@@ -6,5 +6,5 @@
 }
 ---
 
-Users text from the main chat.
+Users text whose advance response was lost.
 <!-- sources: ["Discovery revision 2"] -->
