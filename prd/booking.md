@@ -6,5 +6,5 @@
 }
 ---
 
-Booking text from the chat that commits first.
+Booking text redone after the refusal.
 <!-- sources: ["Discovery revision 2"] -->

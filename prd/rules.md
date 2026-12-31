@@ -6,5 +6,5 @@
 }
 ---
 
-Rules text staged for the shared commit.
+Rules text redone after the refusal.
 <!-- sources: ["Discovery revision 2"] -->
