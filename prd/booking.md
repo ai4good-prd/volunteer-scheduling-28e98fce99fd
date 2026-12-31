@@ -6,5 +6,5 @@
 }
 ---
 
-Booking text that sends its dependent back to review.
+Booking text pushed into a draft section file.
 <!-- sources: ["Discovery revision 2"] -->
