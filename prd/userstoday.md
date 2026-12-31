@@ -6,5 +6,5 @@
 }
 ---
 
-Coordinators fill a spreadsheet every week.
+Users text from the main chat.
 <!-- sources: ["Discovery revision 2"] -->
