@@ -7,5 +7,5 @@
 }
 ---
 
-Technical scope text from the topic chat.
+Technical scope text marked Ready to confirm.
 <!-- sources: ["Discovery revision 2"] -->

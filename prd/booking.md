@@ -6,5 +6,5 @@
 }
 ---
 
-Booking text pushed onto the staged section.
+Booking text marked Ready to confirm.
 <!-- sources: ["Discovery revision 2"] -->

@@ -6,5 +6,5 @@
 }
 ---
 
-Rules text pushed with a copied trailer.
+Rules text marked Ready to confirm.
 <!-- sources: ["Discovery revision 2"] -->
