@@ -6,3 +6,5 @@
 }
 ---
 
+Rules text staged for the shared commit.
+<!-- sources: ["Discovery revision 2"] -->

@@ -6,8 +6,5 @@
 }
 ---
 
-Volunteers book themselves.
+Booking text staged for the shared commit.
 <!-- sources: ["Discovery revision 2"] -->
-
-The rota is a spreadsheet.
-<!-- sources: ["rota.txt"] -->
