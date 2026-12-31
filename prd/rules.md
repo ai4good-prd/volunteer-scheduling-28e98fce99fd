@@ -6,5 +6,5 @@
 }
 ---
 
-Rules text redone after the refusal.
+Rules text pushed while the turn was committing.
 <!-- sources: ["Discovery revision 2"] -->
