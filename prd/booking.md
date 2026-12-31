@@ -6,5 +6,5 @@
 }
 ---
 
-Booking text staged for the shared commit.
+Booking text from the chat that commits first.
 <!-- sources: ["Discovery revision 2"] -->
